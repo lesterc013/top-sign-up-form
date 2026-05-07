@@ -3,9 +3,14 @@
   --input-font-size: 14px;
   --normal-font-size: 14px;
   --normal-font-color: white;
+
+  /* Left Half */
   --logo-font-size: 40px;
   --logo-padding-top-bottom: 10px;
   --label-font-size: 12px;
+
+  /* Right Half */
+  --right-side-padding: 20px;
 
   /* Viewheight percentage for both left and right top halves */
   --left-and-right-top-half-height: 33%;
@@ -46,8 +51,8 @@ body {
     sans-serif;
 }
 
-.right-half div {
-  /* border: 1px solid black; */
+.right-half > div {
+  border: 1px solid black;
 }
 
 .left-half,
@@ -102,5 +107,47 @@ body {
 }
 
 .right-hero > div {
-  padding: 10px 20px;
+  padding: 10px var(--right-side-padding);
+}
+
+.form {
+  padding: 10px var(--right-side-padding);
+}
+
+.form-input {
+  display: flex;
+  flex-direction: column;
+  width: 40%;
+  font-size: var(--input-font-size);
+}
+
+.form-row {
+  display: flex;
+  gap: 40px;
+  padding-bottom: 20px;
+}
+
+.form-content {
+  margin: 10px 0px;
+}
+
+input:focus {
+  outline: none;
+  border: 2px solid rgb(49, 121, 255);
+  border-radius: 4px;
+  box-shadow: 1px 1px rgb(0 0 0 / 15%);
+}
+
+input[type="password"]:valid {
+  outline: none;
+  border: 2px solid rgb(35, 189, 43);
+  border-radius: 4px;
+  box-shadow: 1px 1px rgb(0 0 0 / 15%);
+}
+
+input[type="password"]:invalid {
+  outline: none;
+  border: 2px solid rgb(255, 49, 49);
+  border-radius: 4px;
+  box-shadow: 1px 1px rgb(0 0 0 / 15%);
 }
