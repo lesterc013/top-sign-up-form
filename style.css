@@ -28,10 +28,26 @@ a {
 
 body {
   display: flex;
+  /* system font-stack for standard fonts */
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    avenir next,
+    avenir,
+    segoe ui,
+    helvetica neue,
+    Adwaita Sans,
+    Cantarell,
+    Ubuntu,
+    roboto,
+    noto,
+    helvetica,
+    arial,
+    sans-serif;
 }
 
 .right-half div {
-  border: 1px solid black;
+  /* border: 1px solid black; */
 }
 
 .left-half,
@@ -83,4 +99,8 @@ body {
 
 .right-hero {
   height: var(--left-and-right-top-half-height);
+}
+
+.right-hero > div {
+  padding: 10px 20px;
 }
