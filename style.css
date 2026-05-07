@@ -126,6 +126,7 @@ body {
   display: flex;
   flex-direction: column;
   width: 40%;
+  max-width: 250px;
   font-size: var(--input-font-size);
 }
 
