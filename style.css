@@ -3,7 +3,13 @@
   --input-font-size: 14px;
   --normal-font-size: 14px;
   --normal-font-color: white;
+  --logo-font-size: 40px;
   --label-font-size: 12px;
+}
+
+@font-face {
+  font-family: "Norsebold";
+  src: url(Norsebold.otf);
 }
 
 * {
@@ -42,11 +48,29 @@ div {
   background-size: cover;
 }
 
+.top-logo {
+  width: var(--logo-font-size);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  top: calc(100vh * 0.25);
+  font-family: "Norsebold";
+  font-size: var(--logo-font-size);
+  color: var(--normal-font-color);
+  background-color: rgba(0, 0, 0, 0.25);
+  padding: 10px 0;
+}
+
 .img-credit {
   display: flex;
   justify-content: center;
   font-size: var(--normal-font-size);
   color: var(--normal-font-color);
+  margin-bottom: 10px;
 }
 
 .right-half {
