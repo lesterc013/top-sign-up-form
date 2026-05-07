@@ -130,6 +130,10 @@ body {
   font-size: var(--input-font-size);
 }
 
+.form-input > label {
+  font-weight: var(--bold-font);
+}
+
 .form-row {
   display: flex;
   gap: 40px;
