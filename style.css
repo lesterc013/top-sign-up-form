@@ -11,7 +11,7 @@
 
   /* Right Half */
   --right-side-padding: 20px;
-
+  --bold-font: 600;
   /* Viewheight percentage for both left and right top halves */
   --left-and-right-top-half-height: 33%;
 }
@@ -51,9 +51,9 @@ body {
     sans-serif;
 }
 
-.right-half > div {
+/* .right-half > div {
   border: 1px solid black;
-}
+} */
 
 .left-half,
 .right-half {
@@ -100,10 +100,16 @@ body {
 
 .right-half {
   width: 67%;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
 }
 
 .right-hero {
   height: var(--left-and-right-top-half-height);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
 }
 
 .right-hero > div {
@@ -112,6 +118,8 @@ body {
 
 .form {
   padding: 10px var(--right-side-padding);
+  border-bottom: 1px solid rgba(0, 0, 0, 15%);
+  box-shadow: 4px 4px rgb(0 0 0 / 3%);
 }
 
 .form-input {
@@ -150,4 +158,35 @@ input[type="password"]:invalid {
   border: 2px solid rgb(255, 49, 49);
   border-radius: 4px;
   box-shadow: 1px 1px rgb(0 0 0 / 15%);
+}
+
+.submit-button-container,
+.log-in-container {
+  padding: 20px 20px 0px 20px;
+}
+
+.submit-button-container > button {
+  background-color: #067d8e;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  font-size: var(--normal-font-size);
+  font-weight: var(--bold-font);
+  cursor: pointer;
+  border-radius: 8px;
+  box-shadow: 2px 2px #8888884f;
+}
+
+.log-in-container > a {
+  color: #067d8e;
+  font-weight: var(--bold-font);
+}
+
+.right-hero,
+.right-bottom {
+  background-color: #f5f5f5;
+}
+
+.right-bottom {
+  flex: 1;
 }
