@@ -1,5 +1,54 @@
+:root {
+  --header-font-size: 20px;
+  --input-font-size: 14px;
+  --normal-font-size: 14px;
+  --normal-font-color: white;
+  --label-font-size: 12px;
+}
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+a {
+  color: var(--normal-font-color);
+}
+
+body {
+  display: flex;
+}
+
+div {
+  /* border: 1px solid black; */
+}
+
+.left-half,
+.right-half {
+  height: 100vh;
+}
+
+.left-half {
+  width: 33%;
+}
+
+.background-img {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+  background-image: url(raimond-klavins-L6jxljMeUoo-unsplash.jpg);
+  background-size: cover;
+}
+
+.img-credit {
+  display: flex;
+  justify-content: center;
+  font-size: var(--normal-font-size);
+  color: var(--normal-font-color);
+}
+
+.right-half {
+  width: 67%;
 }
