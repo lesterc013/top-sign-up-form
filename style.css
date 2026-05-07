@@ -4,7 +4,11 @@
   --normal-font-size: 14px;
   --normal-font-color: white;
   --logo-font-size: 40px;
+  --logo-padding-top-bottom: 10px;
   --label-font-size: 12px;
+
+  /* Viewheight percentage for both left and right top halves */
+  --left-and-right-top-half-height: 33%;
 }
 
 @font-face {
@@ -26,8 +30,8 @@ body {
   display: flex;
 }
 
-div {
-  /* border: 1px solid black; */
+.right-half div {
+  border: 1px solid black;
 }
 
 .left-half,
@@ -37,32 +41,32 @@ div {
 
 .left-half {
   width: 33%;
-}
-
-.background-img {
+  background-image: url(raimond-klavins-L6jxljMeUoo-unsplash.jpg);
+  background-size: cover;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  height: 100vh;
-  background-image: url(raimond-klavins-L6jxljMeUoo-unsplash.jpg);
-  background-size: cover;
 }
 
-.top-logo {
-  width: var(--logo-font-size);
+.logo-container {
+  height: var(--left-and-right-top-half-height);
+  display: flex;
+  flex-direction: column-reverse;
 }
 
 .logo {
   display: flex;
   align-items: center;
   justify-content: center;
-  position: relative;
-  top: calc(100vh * 0.25);
   font-family: "Norsebold";
   font-size: var(--logo-font-size);
   color: var(--normal-font-color);
   background-color: rgba(0, 0, 0, 0.25);
-  padding: 10px 0;
+  padding: var(--logo-padding-top-bottom) 0;
+}
+
+.odin-img {
+  width: var(--logo-font-size);
 }
 
 .img-credit {
@@ -75,4 +79,8 @@ div {
 
 .right-half {
   width: 67%;
+}
+
+.right-hero {
+  height: var(--left-and-right-top-half-height);
 }
